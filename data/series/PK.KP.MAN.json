@@ -3,14 +3,6 @@
  "name_en": "Mansehra",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 42.2,
-   "rain_mm": 31.1,
-   "deficit_mm": 11.1,
-   "status": "amber"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 42.2,
@@ -49,6 +41,14 @@
    "rain_mm": 0.3,
    "deficit_mm": 25.9,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 26.2,
+   "rain_mm": 51.5,
+   "deficit_mm": -25.3,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

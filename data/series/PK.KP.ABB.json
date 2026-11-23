@@ -3,14 +3,6 @@
  "name_en": "Abbottabad",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 43.9,
-   "rain_mm": 38.3,
-   "deficit_mm": 5.6,
-   "status": "amber"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 43.9,
@@ -49,6 +41,14 @@
    "rain_mm": 0.2,
    "deficit_mm": 27.1,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 27.3,
+   "rain_mm": 14.3,
+   "deficit_mm": 13.0,
+   "status": "amber"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

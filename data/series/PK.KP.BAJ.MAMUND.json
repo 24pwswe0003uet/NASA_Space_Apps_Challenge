@@ -4,14 +4,6 @@
  "district_id": "PK.KP.BAJ",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 37.5,
-   "rain_mm": 28.4,
-   "deficit_mm": 9.1,
-   "status": "amber"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 37.5,
@@ -50,6 +42,14 @@
    "rain_mm": 5.8,
    "deficit_mm": 17.5,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 23.3,
+   "rain_mm": 28.4,
+   "deficit_mm": -5.1,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

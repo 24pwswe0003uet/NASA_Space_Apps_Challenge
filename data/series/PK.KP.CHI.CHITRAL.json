@@ -4,14 +4,6 @@
  "district_id": "PK.KP.CHI",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 47.4,
-   "rain_mm": 9.0,
-   "deficit_mm": 38.4,
-   "status": "red"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 47.4,
@@ -50,6 +42,14 @@
    "rain_mm": 25.5,
    "deficit_mm": 4.0,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 29.5,
+   "rain_mm": 32.6,
+   "deficit_mm": -3.1,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

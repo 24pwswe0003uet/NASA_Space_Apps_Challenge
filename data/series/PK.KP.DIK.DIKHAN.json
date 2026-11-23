@@ -4,14 +4,6 @@
  "district_id": "PK.KP.DIK",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 50.7,
-   "rain_mm": 1.4,
-   "deficit_mm": 49.3,
-   "status": "red"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 50.7,
@@ -50,6 +42,14 @@
    "rain_mm": 0.0,
    "deficit_mm": 31.5,
    "status": "red"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 31.5,
+   "rain_mm": 0.7,
+   "deficit_mm": 30.8,
+   "status": "red"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

@@ -3,14 +3,6 @@
  "name_en": "Swat",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 38.1,
-   "rain_mm": 26.2,
-   "deficit_mm": 11.9,
-   "status": "amber"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 38.1,
@@ -49,6 +41,14 @@
    "rain_mm": 2.6,
    "deficit_mm": 21.1,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 23.7,
+   "rain_mm": 56.8,
+   "deficit_mm": -33.1,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }

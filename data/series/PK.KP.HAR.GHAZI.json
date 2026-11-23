@@ -4,14 +4,6 @@
  "district_id": "PK.KP.HAR",
  "dekads": [
   {
-   "start": "2026-09-11",
-   "end": "2026-09-20",
-   "et_mm": 45.3,
-   "rain_mm": 37.5,
-   "deficit_mm": 7.8,
-   "status": "amber"
-  },
-  {
    "start": "2026-09-21",
    "end": "2026-09-30",
    "et_mm": 45.3,
@@ -50,6 +42,14 @@
    "rain_mm": 0.2,
    "deficit_mm": 28.0,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-11",
+   "end": "2026-11-20",
+   "et_mm": 28.2,
+   "rain_mm": 7.6,
+   "deficit_mm": 20.6,
+   "status": "amber"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-16T10:33:53Z"
+ "generated_at": "2026-11-23T11:42:33Z"
 }
