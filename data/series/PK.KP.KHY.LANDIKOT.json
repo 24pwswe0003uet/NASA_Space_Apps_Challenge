@@ -15,24 +15,24 @@
    "start": "2026-10-01",
    "end": "2026-10-10",
    "et_mm": 35.1,
-   "rain_mm": 6.6,
-   "deficit_mm": 28.5,
+   "rain_mm": 12.5,
+   "deficit_mm": 22.6,
    "status": "amber"
   },
   {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 35.1,
-   "rain_mm": 13.7,
-   "deficit_mm": 21.4,
+   "rain_mm": 27.0,
+   "deficit_mm": 8.1,
    "status": "amber"
   },
   {
    "start": "2026-10-21",
    "end": "2026-10-31",
    "et_mm": 38.7,
-   "rain_mm": 1.6,
-   "deficit_mm": 37.1,
+   "rain_mm": 1.4,
+   "deficit_mm": 37.3,
    "status": "red"
   },
   {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-23T11:42:33Z"
+ "generated_at": "2026-11-30T12:51:45Z"
 }
