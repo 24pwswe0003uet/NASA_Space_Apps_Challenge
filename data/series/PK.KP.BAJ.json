@@ -3,14 +3,6 @@
  "name_en": "Bajaur",
  "dekads": [
   {
-   "start": "2026-09-21",
-   "end": "2026-09-30",
-   "et_mm": 45.3,
-   "rain_mm": 10.8,
-   "deficit_mm": 34.5,
-   "status": "red"
-  },
-  {
    "start": "2026-10-01",
    "end": "2026-10-10",
    "et_mm": 35.3,
@@ -49,6 +41,14 @@
    "rain_mm": 9.9,
    "deficit_mm": 18.3,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 28.2,
+   "rain_mm": 0.0,
+   "deficit_mm": 28.2,
+   "status": "amber"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-30T12:51:45Z"
+ "generated_at": "2026-12-07T12:35:05Z"
 }

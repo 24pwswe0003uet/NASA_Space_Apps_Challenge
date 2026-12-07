@@ -3,14 +3,6 @@
  "name_en": "Malakand",
  "dekads": [
   {
-   "start": "2026-09-21",
-   "end": "2026-09-30",
-   "et_mm": 47.6,
-   "rain_mm": 11.3,
-   "deficit_mm": 36.3,
-   "status": "red"
-  },
-  {
    "start": "2026-10-01",
    "end": "2026-10-10",
    "et_mm": 37.1,
@@ -49,6 +41,14 @@
    "rain_mm": 14.5,
    "deficit_mm": 15.1,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 29.6,
+   "rain_mm": 0.0,
+   "deficit_mm": 29.6,
+   "status": "amber"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-30T12:51:45Z"
+ "generated_at": "2026-12-07T12:35:05Z"
 }

@@ -4,14 +4,6 @@
  "district_id": "PK.KP.ABB",
  "dekads": [
   {
-   "start": "2026-09-21",
-   "end": "2026-09-30",
-   "et_mm": 43.4,
-   "rain_mm": 18.5,
-   "deficit_mm": 24.9,
-   "status": "amber"
-  },
-  {
    "start": "2026-10-01",
    "end": "2026-10-10",
    "et_mm": 33.8,
@@ -50,6 +42,14 @@
    "rain_mm": 14.3,
    "deficit_mm": 12.7,
    "status": "amber"
+  },
+  {
+   "start": "2026-11-21",
+   "end": "2026-11-30",
+   "et_mm": 27.0,
+   "rain_mm": 0.0,
+   "deficit_mm": 27.0,
+   "status": "amber"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-11-30T12:51:45Z"
+ "generated_at": "2026-12-07T12:35:05Z"
 }
