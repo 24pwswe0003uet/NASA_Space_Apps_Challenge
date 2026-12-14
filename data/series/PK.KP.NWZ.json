@@ -3,14 +3,6 @@
  "name_en": "North Waziristan",
  "dekads": [
   {
-   "start": "2026-10-01",
-   "end": "2026-10-10",
-   "et_mm": 33.6,
-   "rain_mm": 13.3,
-   "deficit_mm": 20.3,
-   "status": "amber"
-  },
-  {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 33.6,
@@ -49,6 +41,14 @@
    "rain_mm": 0.0,
    "deficit_mm": 26.9,
    "status": "amber"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 19.2,
+   "rain_mm": 35.4,
+   "deficit_mm": -16.2,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-12-07T12:35:05Z"
+ "generated_at": "2026-12-14T18:24:38Z"
 }

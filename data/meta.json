@@ -1,15 +1,11 @@
 {
- "generated_at": "2026-12-07T12:35:05Z",
+ "generated_at": "2026-12-14T18:24:38Z",
  "mode": "demo",
  "latest_dekad": {
-  "start": "2026-11-21",
-  "end": "2026-11-30"
+  "start": "2026-12-01",
+  "end": "2026-12-10"
  },
  "dekads": [
-  {
-   "start": "2026-10-01",
-   "end": "2026-10-10"
-  },
   {
    "start": "2026-10-11",
    "end": "2026-10-20"
@@ -29,6 +25,10 @@
   {
    "start": "2026-11-21",
    "end": "2026-11-30"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10"
   }
  ],
  "thresholds": {
@@ -81,9 +81,9 @@
   "districts": 31,
   "level3_units": 122,
   "district_status": {
-   "green": 0,
-   "amber": 25,
-   "red": 6,
+   "green": 21,
+   "amber": 10,
+   "red": 0,
    "nodata": 0
   },
   "rain_missing_units": 0

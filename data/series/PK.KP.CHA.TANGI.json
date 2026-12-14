@@ -4,14 +4,6 @@
  "district_id": "PK.KP.CHA",
  "dekads": [
   {
-   "start": "2026-10-01",
-   "end": "2026-10-10",
-   "et_mm": 32.2,
-   "rain_mm": 10.5,
-   "deficit_mm": 21.7,
-   "status": "amber"
-  },
-  {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 32.2,
@@ -50,6 +42,14 @@
    "rain_mm": 0.0,
    "deficit_mm": 25.8,
    "status": "amber"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 18.4,
+   "rain_mm": 41.0,
+   "deficit_mm": -22.6,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-12-07T12:35:05Z"
+ "generated_at": "2026-12-14T18:24:38Z"
 }

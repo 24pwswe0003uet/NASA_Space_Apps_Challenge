@@ -3,14 +3,6 @@
  "name_en": "Haripur",
  "dekads": [
   {
-   "start": "2026-10-01",
-   "end": "2026-10-10",
-   "et_mm": 37.3,
-   "rain_mm": 5.2,
-   "deficit_mm": 32.1,
-   "status": "red"
-  },
-  {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 37.3,
@@ -49,6 +41,14 @@
    "rain_mm": 0.0,
    "deficit_mm": 29.8,
    "status": "amber"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 21.3,
+   "rain_mm": 33.1,
+   "deficit_mm": -11.8,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -67,5 +67,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-12-07T12:35:05Z"
+ "generated_at": "2026-12-14T18:24:38Z"
 }

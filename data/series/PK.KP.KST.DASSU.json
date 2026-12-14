@@ -4,14 +4,6 @@
  "district_id": "PK.KP.KST",
  "dekads": [
   {
-   "start": "2026-10-01",
-   "end": "2026-10-10",
-   "et_mm": 33.2,
-   "rain_mm": 1.7,
-   "deficit_mm": 31.5,
-   "status": "red"
-  },
-  {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 33.2,
@@ -50,6 +42,14 @@
    "rain_mm": 1.7,
    "deficit_mm": 24.9,
    "status": "amber"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 19.0,
+   "rain_mm": 53.8,
+   "deficit_mm": -34.8,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-12-07T12:35:05Z"
+ "generated_at": "2026-12-14T18:24:38Z"
 }

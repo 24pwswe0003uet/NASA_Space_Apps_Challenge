@@ -4,14 +4,6 @@
  "district_id": "PK.KP.BAT",
  "dekads": [
   {
-   "start": "2026-10-01",
-   "end": "2026-10-10",
-   "et_mm": 29.6,
-   "rain_mm": 10.3,
-   "deficit_mm": 19.3,
-   "status": "amber"
-  },
-  {
    "start": "2026-10-11",
    "end": "2026-10-20",
    "et_mm": 29.6,
@@ -50,6 +42,14 @@
    "rain_mm": 0.0,
    "deficit_mm": 23.7,
    "status": "amber"
+  },
+  {
+   "start": "2026-12-01",
+   "end": "2026-12-10",
+   "et_mm": 16.9,
+   "rain_mm": 63.1,
+   "deficit_mm": -46.2,
+   "status": "green"
   }
  ],
  "hectares": {
@@ -68,5 +68,5 @@
   "rain": "live",
   "crops": "synthetic"
  },
- "generated_at": "2026-12-07T12:35:05Z"
+ "generated_at": "2026-12-14T18:24:38Z"
 }
